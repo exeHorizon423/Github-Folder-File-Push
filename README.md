@@ -153,8 +153,9 @@ This is a warning about *unrecognised* software. It is not a detection of malwar
 2. If the install is blocked outright, open **Play Store → profile → Play Protect → Settings** and temporarily turn off *Scan apps with Play Protect*, install, then turn it back on. Only do this for a build you made yourself.
 3. If an older build with a different signing key is installed, **uninstall it first** (a signature mismatch also blocks the install).
 
-### How to check the file yourself (VirusTotal)
-1. Open <https://www.virustotal.com/gui/file/8537b57b327ad833b500661fc5643168db2a37cfc80fedc9ec9ab297efa2ce34?nocache=1> → **File** and upload the APK (or paste the file's SHA-256 in the search box).
+### How to check the file yourself 
+1.**[VirusTotal Repot Open](https://www.virustotal.com/gui/file/8537b57b327ad833b500661fc5643168db2a37cfc80fedc9ec9ab297efa2ce34?nocache=1)**
+**File** and upload the APK (or paste the file's SHA-256 in the search box).
 2. Read the **Detection** tab. Zero detections means none of the scanning engines flagged the file.
 3. Typical tags for this app: `android`, `apk`, `contains-elf`. The `contains-elf` tag is expected, because the APK carries native ARM64 libraries.
 4. Compare the **SHA-256** shown on VirusTotal with the hash printed by the build (`SHA-256:` in the Colab output / the workflow log) to confirm you scanned the same file.
